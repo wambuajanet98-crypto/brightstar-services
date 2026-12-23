@@ -136,23 +136,84 @@ nav a:hover {
             gap: 20px;
         }
 
-        .product {
-            background-color: white;
-            padding: 25px;
-            border-radius: 15px;
-            width: 220px;
-            border: 1px solid #f2c3dc;
-        }
+        .
+.products {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff8fb;
+}
 
-        .product h3 {
-            color: #a32370;
-        }
+.products h2 {
+    color: #8b5266;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
 
-        .about, .contact {
-            padding: 40px 20px;
-            text-align: center;
-            background-color: #fce5f0;
-        }
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product {
+    background-color: white;
+    padding: 20px;
+    border-radius: 18px;
+    width: 240px;
+    border: 1px solid #f2dce4;
+    box-shadow: 0 5px 15px rgba(139,82,102,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(139,82,102,0.15);
+}
+
+.product img {
+    width: 100%;
+    max-width: 200px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product h3 {
+    color: #8b5266;
+    font-size: 19px;
+}
+
+.about, .contact {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f8e7ec;
+}
+
+.about h2, .contact h2 {
+    color: #8b5266;
+}
+
+footer {
+    background-color: #633749;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+@media (max-width: 600px) {
+    .product {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .products h2 {
+        font-size: 25px;
+    }
+}
+
 
         footer {
             background-color: #781653;
