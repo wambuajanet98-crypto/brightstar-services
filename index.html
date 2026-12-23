@@ -13,62 +13,116 @@
     <title>BrightStar Services | Beauty & Cosmetics</title>
 
     <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #fff8fb;
-            color: #4b153b;
-        }
+        
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            background-color: white;
-            padding: 20px;
-            text-align: center;
-        }
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fff8fb;
+    color: #292329;
+    line-height: 1.6;
+}
 
-        header h1 {
-            color: #a32370;
-            margin: 0;
-        }
+header {
+    background-color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
 
-        nav {
+header h1 {
+    color: #8b5266;
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 12px;
+    background-color: #8b5266;
+    padding: 14px;
 }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    padding: 8px 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
 
-        .hero {
-            background-color: #f8c9df;
-            text-align: center;
-            padding: 65px 20px;
-        }
+nav a:hover {
+    background-color: #b97891;
+}
 
-        .hero h2 {
-            font-size: 38px;
-            color: #70134f;
-        }
+.hero {
+    background-color: #f8e7ec;
+    text-align: center;
+    padding: 75px 20px;
+}
 
-        .hero p {
-            font-size: 19px;
-        }
+.hero h2 {
+    font-size: 38px;
+    color: #8b5266;
+    margin-bottom: 15px;
+}
 
-        .button {
-            display: inline-block;
-            background-color: #a32370;
-            color: white;
-            padding: 14px 25px;
-            text-decoration: none;
-            border-radius: 25px;
-            margin-top: 15px;
-        }
+.hero p {
+    font-size: 19px;
+    color: #51404a;
+}
+
+.button {
+    display: inline-block;
+    background-color: #8b5266;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.button:hover {
+    background-color: #633749;
+    transform: translateY(-2px);
+}
+
+/* Mobile-friendly design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+    }
+}
 
         .products {
             padding: 35px 20px;
